@@ -10,3 +10,5 @@ out/test/**
 extester.config.json
 tsconfig.json
 .oxlintrc.json
+AGENTS.md
+docs/**

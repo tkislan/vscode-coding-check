@@ -38,7 +38,3 @@ xvfb-run -a npm run ui-test
 ### CI
 
 Actions used by `.github/workflows` are pinned in `.github/workflows/actions.lock`. After adding or bumping an action, regenerate it with [`gh actions-lock`](https://github.com/github/gh-actions-lock) (`gh extension install github/gh-actions-lock`) and commit both files.
-
-## Project knowledge
-
-Decisions are recorded in [`docs/decisions/`](docs/decisions/README.md) and other project knowledge in [`docs/kb/`](docs/kb/README.md). Instructions for coding agents are in [`AGENTS.md`](AGENTS.md).

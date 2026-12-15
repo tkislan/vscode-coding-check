@@ -1,7 +1,8 @@
 {
   "$schema": "./node_modules/vscode-extension-tester/resources/extester.schema.json",
   "setup": {
-    "vscodeVersion": "max"
+    "vscodeVersion": "max",
+    "extensionsDir": "./.vscode-test/extensions"
   },
   "run": {
     "testFiles": ["./src/test/ui/**/*.test.ts"],

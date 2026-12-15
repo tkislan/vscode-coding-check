@@ -1,0 +1,12 @@
+{
+    "recommendations": [
+        "github.vscode-pull-request-github",
+        "redhat.vscode-yaml",
+        "oxc.oxc-vscode",
+        "redhat.extester-runner"
+    ],
+    "unwantedRecommendations": [
+        "dbaeumer.vscode-eslint",
+        "esbenp.prettier-vscode"
+    ]
+}

@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/oxlint/configuration_schema.json",
+  "options": {
+    "typeAware": true
+  },
+  "rules": {
+    // VS Code APIs return Thenable, which this rule skips unless checkThenables is set.
+    "typescript/no-floating-promises": ["error", { "checkThenables": true }]
+  }
+}

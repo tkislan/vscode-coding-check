@@ -1,0 +1,10 @@
+{
+  "$schema": "./node_modules/vscode-extension-tester/resources/extester.schema.json",
+  "setup": {
+    "vscodeVersion": "max"
+  },
+  "run": {
+    "testFiles": ["./src/test/ui/**/*.test.ts"],
+    "mochaConfig": "./.mocharc-ui.json"
+  }
+}

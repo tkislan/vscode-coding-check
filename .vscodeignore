@@ -1,0 +1,12 @@
+.agent-local/**
+.github/**
+.vscode/**
+src/**
+out/test/**
+**/*.map
+.gitignore
+.mocharc*.json
+.nvmrc
+extester.config.json
+tsconfig.json
+.oxlintrc.json

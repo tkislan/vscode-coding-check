@@ -1,0 +1,4 @@
+{
+  "spec": "src/test/unit/**/*.test.ts",
+  "node-option": ["import=tsx"]
+}

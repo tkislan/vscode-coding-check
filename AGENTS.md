@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Coding Check (`vscode-coding-check`) is a VS Code extension for tracking and analyzing changes written to files in the workspace. It is at the scaffold stage: the only command is the placeholder _Coding Check: Hello World_.
+Coding Check (`vscode-coding-check`) is a VS Code extension for tracking and analyzing changes written to files in the workspace. It records how students write their assignments so teachers can see how much was typed by hand and how much came from AI tools or pastes. The teacher analyzes the logs with a separate tool in a private repository; this repository holds the recorder only. It is at the scaffold stage: the only command is the placeholder _Coding Check: Hello World_.
 
 ## Layout
 

@@ -31,7 +31,9 @@ Checked against VS Code 1.151.0 (tag `1.151.0`, commit `b0a88f1`). Source paths 
   - The extension runs in extension development mode on Insiders (source only).
   - VS Code runs with a bare `--enable-proposed-api`, which enables every proposal for every extension, or runs from source (source only).
 - Otherwise the extension still activates. The event has no `detailedReason` key, so `'detailedReason' in e` is `false`. VS Code logs `Extension '<id> CANNOT USE these API proposals 'textDocumentChangeReason'` (observed, quoted as printed).
-- `vsce package` does not check proposals. `vsce publish` refuses unless given `--allow-proposed-apis textDocumentChangeReason` (`microsoft/vscode-vsce` `src/publish.ts:365-377`, commit `032c66e`). The VS Code docs say extensions that use proposed APIs should not be published to the Marketplace. Whether the Marketplace server rejects them was not checked. Open VSX has no such check in its code.
+- `vsce package` does not check proposals. `vsce publish` refuses unless given `--allow-proposed-apis textDocumentChangeReason` (`microsoft/vscode-vsce` `src/publish.ts:365-377`, commit `032c66e`). The VS Code docs say extensions that use proposed APIs should not be published to the Marketplace (`microsoft/vscode-docs` `api/advanced-topics/using-proposed-api.md`).
+- The Marketplace does not enforce that. On 2026-12-16 its public gallery API served third-party extensions that declare proposals and are not on the allowlist, for example `MermaidChart.vscode-mermaid-chart` 2.8.4 (`scmProviderOptions`) and `darkmusic.fossil-scm` 1.0.10 (`timeline`).
+- `ovsx publish` (1.5.0) packages with vsce's `createVSIX` and runs no proposal check. Open VSX serves such extensions too, for example `jeanp413.open-remote-ssh` 0.6.2 (`resolvers`, read from its published manifest).
 
 ### What each edit is labeled
 

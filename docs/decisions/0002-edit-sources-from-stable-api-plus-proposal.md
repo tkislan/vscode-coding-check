@@ -22,4 +22,4 @@ Both. The extension always records what the stable API gives: paste-provider eve
 - Students who want detailed labels add the `argv.json` key; the setup instructions must explain it. A student who skips it, or cheats, produces stable-mode recordings, and the report must show the mode.
 - Labels are internal VS Code strings with no version. Code that reads them must accept unknown sources and missing metadata, and tests should pin the labels observed in a real VS Code.
 - Labels name the code path, not the actor: an extension that calls the `type` command produces keyboard labels. They are evidence, not proof.
-- How the extension is published is not decided yet: the Marketplace (with `--allow-proposed-apis`, acceptance not verified), Open VSX, or a VSIX handed out by the teacher.
+- The extension is published to the Marketplace and Open VSX with the proposal declared ([0007](0007-publish-to-marketplace-and-open-vsx.md)).
